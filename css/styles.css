@@ -1,0 +1,110 @@
+/* header */
+body{
+  font-family: "Fredoka", sans-serif;
+}
+
+.topo{
+  border-bottom: 1px solid #d5d5d5;
+}
+
+.topo .text-header{
+  width: 800px;
+  margin: 0 auto;  
+  padding: 14px 0;;
+}
+
+.topo .text-header p{
+  padding: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.secao-banner{
+  background-image: url('../img/capa.jpg');
+  min-height: 500px;
+  background-size: cover;
+}
+
+.secao-banner .text-right{
+  text-align: right;
+  padding: 50px 20px;
+  width: 800px;
+  margin: 0 auto;
+}
+
+.secao-banner .text-right h2
+.secao-banner .text-right p
+{
+  margin: 0;
+}
+
+.secao-sobre{
+  width: 800px;
+  margin: 0 auto;
+}
+
+
+.imagens{
+  width: 800px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.imagens img{
+  width: 32%;
+  height: auto;
+}
+
+.secao-sobre span{
+  border-left: 1px solid #d5d5d5;
+  padding-left: 8px;
+}
+
+.atuacao{
+  padding: 50px 0;
+  background-image: url('../img/fundo.jpg');
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.text-center{
+  width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.atuacao .text-center h3{
+  color: white;
+  font-size: 36px;
+}
+
+.secao-area-atuacao{
+  width: 800px;
+  margin: 0 auto;
+}
+
+.secao-area-atuacao h3
+.secao-area-atuacao p
+{
+  margin: 0;;
+}
+
+.contato{
+  padding: 50px 0;
+  background-image: url('../img/fundo.jpg');
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.contato .text-center h3{
+  color: white;
+  font-size: 36px;
+}
+
+/* footer */
+.footer{
+  width: 800px;
+  margin: 0 auto;
+}
